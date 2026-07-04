@@ -1,0 +1,19 @@
+every 20 ticks do
+    input from Storage
+    output 8 to each Chamber
+
+    forget
+
+    input with tag #hostilenetworks:generalized_predictions from Chamber
+    output to Storage
+
+    forget
+
+    input hostilenetworks:prediction from Chamber
+    output to each Fabricator
+
+    forget
+
+    input from Fabricator
+    output to Storage
+end
